@@ -865,5 +865,106 @@
     }
    ]
   }
+ ],
+ "horarios": {
+  "migracion": 60,
+  "equipaje": 30,
+  "vuelo_nac": 60,
+  "pre_nac": 90,
+  "pre_int": 180,
+  "margen": 30,
+  "shuttle_ant": 90,
+  "carretera": 60,
+  "carretera_pico": 90,
+  "noche": 1080,
+  "primero": 180,
+  "nota": "Fuentes: el operador espera 1 h tras el aterrizaje; el trayecto aeropuerto–Antigua dura unos 60 min (90 o más en hora pico); Atitrans publica 90 min de Antigua al aeropuerto; el primer shuttle sale a las 03:00. Son supuestos míos, no de una fuente: llegar 3 h antes a un vuelo internacional, 90 min antes a uno nacional, 30 min de equipaje en vuelo nacional, 30 min de margen y que después de las 18:00 ya es de noche. El vuelo Flores–Guatemala dura 1 h según el documento original.",
+  "fuentes": {
+   "1": [
+    {
+     "n": "Living in Guatemala, aeropuerto–Antigua",
+     "u": "https://livinginguatemala.com/es/transporte/aeropuerto-guatemala-a-antigua/"
+    },
+    {
+     "n": "Civitatis (espera de 1 h tras el aterrizaje)",
+     "u": "https://www.civitatis.com/es/antigua-guatemala/traslados/?aid=101079"
+    }
+   ],
+   "10": [
+    {
+     "n": "Living in Guatemala, aeropuerto–Antigua",
+     "u": "https://livinginguatemala.com/es/transporte/aeropuerto-guatemala-a-antigua/"
+    },
+    {
+     "n": "Civitatis (espera de 1 h tras el aterrizaje)",
+     "u": "https://www.civitatis.com/es/antigua-guatemala/traslados/?aid=101079"
+    }
+   ],
+   "12": [
+    {
+     "n": "Living in Guatemala, Antigua–aeropuerto",
+     "u": "https://livinginguatemala.com/es/transporte/antigua-al-aeropuerto-la-aurora/"
+    },
+    {
+     "n": "Living in Guatemala, aeropuerto–Antigua",
+     "u": "https://livinginguatemala.com/es/transporte/aeropuerto-guatemala-a-antigua/"
+    }
+   ]
+  },
+  "fijos": {
+   "5": {
+    "x": "El shuttle directo sale de Panajachel a las 07:30 y tarda de 9,5 a 12 h: llegas entre las 17:00 y las 19:30.",
+    "s": [
+     {
+      "n": "Living in Guatemala, Atitlán–Semuc",
+      "u": "https://livinginguatemala.com/es/transporte/lago-atitlan-a-semuc-champey/"
+     }
+    ]
+   },
+   "7": {
+    "x": "El shuttle sale de Lanquín a las 08:00 y tarda unas 8 h: llegas a Flores hacia las 16:00.",
+    "s": [
+     {
+      "n": "Living in Guatemala, Lanquín–Flores",
+      "u": "https://livinginguatemala.com/es/transporte/lanquin-a-flores/"
+     }
+    ]
+   },
+   "9": {
+    "x": "Los shuttles para ver el amanecer en Tikal salen entre las 04:30 y las 05:00.",
+    "s": [
+     {
+      "n": "Living in Guatemala, Guate–Flores–Tikal",
+      "u": "https://livinginguatemala.com/es/transporte/ciudad-de-guatemala-a-flores-tikal/"
+     }
+    ]
+   }
+  }
+ },
+ "colores": [
+  {
+   "n": "Jade",
+   "c": "#0f7a5c"
+  },
+  {
+   "n": "Lago",
+   "c": "#1c6e8c"
+  },
+  {
+   "n": "Volcán",
+   "c": "#c2410c"
+  },
+  {
+   "n": "Uva",
+   "c": "#6d28d9"
+  },
+  {
+   "n": "Rosa",
+   "c": "#be185d"
+  },
+  {
+   "n": "Carbón",
+   "c": "#334155"
+  }
  ]
 }
